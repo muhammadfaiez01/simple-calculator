@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="calculator">
+    <h2>Simple Calculator</h2>
+
+    <input type="number" id="num1" placeholder="First number">
+    <input type="number" id="num2" placeholder="Second number">
+
+    <div class="buttons">
+        <button onclick="calculate('+')">Add</button>
+        <button onclick="calculate('-')">Sub</button>
+        <button onclick="calculate('*')">Mul</button>
+        <button onclick="calculate('/')">Div</button>
+    </div>
+
+    <h3>Result: <span id="result">0</span></h3>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
